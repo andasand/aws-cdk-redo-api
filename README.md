@@ -1,58 +1,21 @@
+# 🌀 AWS CDK Redo API (Python)
 
-# Welcome to your CDK Python project!
+This project is a **serverless REST API** built with the **AWS Cloud Development Kit (CDK)** using **Python**. The API simulates a "Redo" list (like a todo list) and is a solid starting point for building modern, code-defined, serverless backends.
 
-This is a blank project for CDK development with Python.
+---
 
-The `cdk.json` file tells the CDK Toolkit how to execute your app.
+## 🚀 What It Does
 
-This project is set up like a standard Python project.  The initialization
-process also creates a virtualenv within this project, stored under the `.venv`
-directory.  To create the virtualenv it assumes that there is a `python3`
-(or `python` for Windows) executable in your path with access to the `venv`
-package. If for any reason the automatic creation of the virtualenv fails,
-you can create the virtualenv manually.
+This CDK app deploys:
 
-To manually create a virtualenv on MacOS and Linux:
+- 🧠 An **AWS Lambda Function** (written in Python)
+- 🌐 An **Amazon API Gateway REST API**
+- ✅ One endpoint: `GET /redos`
+- 📦 Returns a simple JSON array of "redos" — items you'd like to redo
 
-```
-$ python -m venv .venv
-```
+---
 
-After the init process completes and the virtualenv is created, you can use the following
-step to activate your virtualenv.
+## 🔍 Example API Call
 
-```
-$ source .venv/bin/activate
-```
+After deploying with `cdk deploy`, you'll get a URL like this:
 
-If you are a Windows platform, you would activate the virtualenv like this:
-
-```
-% .venv\Scripts\activate.bat
-```
-
-Once the virtualenv is activated, you can install the required dependencies.
-
-```
-$ pip install -r requirements.txt
-```
-
-At this point you can now synthesize the CloudFormation template for this code.
-
-```
-$ cdk synth
-```
-
-To add additional dependencies, for example other CDK libraries, just add
-them to your `setup.py` file and rerun the `pip install -r requirements.txt`
-command.
-
-## Useful commands
-
- * `cdk ls`          list all stacks in the app
- * `cdk synth`       emits the synthesized CloudFormation template
- * `cdk deploy`      deploy this stack to your default AWS account/region
- * `cdk diff`        compare deployed stack with current state
- * `cdk docs`        open CDK documentation
-
-Enjoy!
